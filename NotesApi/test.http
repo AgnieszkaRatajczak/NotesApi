@@ -1,0 +1,30 @@
+﻿### 1. REJESTRACJA
+POST https://localhost:7098/register
+Content-Type: application/json
+
+{
+  "email": "al@a.pl",
+  "password": "1234"
+}
+
+### 2. LOGOWANIE
+POST https://localhost:7098/login
+Content-Type: application/json
+
+{
+  "email": "al@a.pl",
+  "password": "1234"
+}
+
+### 3. POBIERANIE NOTATEK (GET)
+GET https://localhost:7098/notes
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjIiLCJleHAiOjE3NjgxNzMyMDB9.IUR5OoLSHAi5nXV7xMxYTeifRsVU5zThoNl3M5IvokY
+
+### 4. DODAWANIE NOTATKI (POST)
+POST https://localhost:7098/notes
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjIiLCJleHAiOjE3NjgxNzMyMDB9.IUR5OoLSHAi5nXV7xMxYTeifRsVU5zThoNl3M5IvokY
+
+{
+  "content": "Moja pierwsza notatka"
+}
